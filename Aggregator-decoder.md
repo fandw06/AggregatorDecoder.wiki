@@ -1,5 +1,6 @@
 ## Aggregator Decoder
 The AggregatorDecoder is a library for decoding and parsing data transmitted from BSN SoC for Aggregator application in [ASSIST project](https://assist.ncsu.edu/). The wireless comminucation between SoC and aggregator uses Ultra-wide band (UWB) radio to achive lower energy comsumption in short range, and the data is modulated using OOK. An FPGA board is used to demodulate data from receiver antenna, and send the 256 bits out to an IOIO board. Then the raw data is further decoded and parsed using this library to obtain calibrated sensor data (acceleration, ECG, voltage of a super-capacitor).
+![Functional block](https://github.com/fandw06/AggregatorDecoder/blob/master/AggregatorDecoder/resource/decoder.png)
 
 ## Packet Type
 The packet in the communication contains a header indicating data type, a payload and a trailer (now it is fixed as 0xffff for all packet types).
