@@ -37,7 +37,8 @@ The packet in the communication contains a header indicating data type, a payloa
 <td>Trailer</td>
 </tr>
 </table>
-
+va = 00 + the 6 most significant bits of the vol sample, <p>
+vb = 2 least significant bits of the vol sample + 000000
 #### SAP_ACC_ECG = <I>0x532D</I>
 <table>
 <tr>
@@ -55,6 +56,8 @@ The packet in the communication contains a header indicating data type, a payloa
 <td>Trailer</td>
 </tr>
 </table>
+va = 00 + the 6 most significant bits of the vol sample, <p>
+vb = 2 least significant bits of the vol sample + 000000
 #### SAP_ALL = <I>0x5C2D</I>
 <table>
 <tr>
